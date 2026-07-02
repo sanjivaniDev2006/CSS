@@ -1,0 +1,23 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: blanchedalmond;
+}
+.ball{
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    border-radius: 50%;
+    animation: bounce 1s infinite alternate;
+}
+@keyframes bounce {
+    from{
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-200px);
+    }
+}
