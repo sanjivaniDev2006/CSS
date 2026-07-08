@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: rgb(242, 237, 237);
+}
+
+.btn{
+    margin-top: 10%;
+    margin-left: 40%;
+    padding: 10px 20px;
+    background-color: white;
+    color: #007BFF;
+    border: 2px solid #007BFF;
+    border-radius: 5px;
+    font-size: 1.2rem;
+    font-family: monospace;
+    transition: all 0.3s ease-in-out;
+}
+.btn:hover{
+    background-color:#007BFF ;
+    color:white;
+    border: 2px solid #007BFF;
+    transform: scale(1.1);
+}
