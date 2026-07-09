@@ -4,18 +4,18 @@
     box-sizing: border-box;
 }
 
-.colour-container{
+.color-container{
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 30px;
 }
 
-.colour-item{
+.color-item{
     background-color: #0f0c0c;
     overflow: hidden;
 }
 
-.colour-item img{
+.color-item img{
     width: 100%;
     height: 100%;
     object-fit: cover;
